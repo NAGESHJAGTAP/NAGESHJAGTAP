@@ -16,7 +16,7 @@
 
 <br/>
 
-<a href="[https://www.linkedin.com/in/nagesh-jagtap-9bb56031a/]">
+<a href="https://www.linkedin.com/in/nagesh-jagtap-9bb56031a/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="mailto:nageshjagtap063@gmail.com">
